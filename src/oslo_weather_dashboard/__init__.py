@@ -1,0 +1,1 @@
+"""Oslo weather dashboard."""

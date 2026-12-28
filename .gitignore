@@ -27,3 +27,5 @@ dist/
 # Operating-system files
 .DS_Store
 Thumbs.db
+# Local MET contact details
+settings.local.toml

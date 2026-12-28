@@ -5,7 +5,8 @@
       "name": "Python: Debug application",
       "type": "debugpy",
       "request": "launch",
-      "module": "python_project_template",
+      "module": "oslo_weather_dashboard",
+      "args": ["--demo", "--windowed"],
       "justMyCode": true
     }
   ]

@@ -1,0 +1,13 @@
+[weather]
+# Before using live forecasts, read and accept:
+# https://docs.api.met.no/doc/TermsOfService
+# Supply your genuine contact email or website (sent with the MET API request).
+contact = ""
+accept_met_terms = false
+# The app additionally obeys the API's Expires header and adds a small jitter.
+refresh_minutes = 30
+
+[display]
+# Overview → today → tomorrow → third day → overview
+rotation_seconds = 15
+auto_rotate = true
